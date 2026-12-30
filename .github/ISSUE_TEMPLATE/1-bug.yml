@@ -1,0 +1,54 @@
+name: Bug
+description: Something is broken or shows a wrong number.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > [!WARNING]
+        > This page is public. Do not post real balances, account numbers or screenshots that show them.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      multiple: true
+      options:
+        - Android app
+        - iPhone or iPad app
+        - Web app
+        - Website (wealthally.app)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: In the app, open More, then About. Leave it empty for the website.
+  - type: input
+    id: device
+    attributes:
+      label: Device or browser
+      placeholder: Pixel 8 with Android 15, or Firefox on Windows
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: List the steps, so we can repeat them.
+      placeholder: |
+        1. Open My accounts
+        2. Tap ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: If a number is wrong, use made-up amounts that show the same problem.
+    validations:
+      required: true

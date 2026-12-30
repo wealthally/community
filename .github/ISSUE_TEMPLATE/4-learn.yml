@@ -1,0 +1,23 @@
+name: Learn article or glossary
+description: A guide or a definition is wrong, unclear or missing.
+labels: [docs]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: Paste the link. If the page does not exist yet, write the topic.
+      placeholder: https://wealthally.app/learn/articles/net-worth/
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested text
+      description: Optional. If you quote a fact or a figure, add the source.

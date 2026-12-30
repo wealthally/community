@@ -1,0 +1,28 @@
+name: Feature or improvement
+description: Something new, or a better way to do something that exists.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If the idea is still rough, [a discussion](https://github.com/wealthally/community/discussions/new?category=ideas) is a better place to start.
+
+        > [!WARNING]
+        > This page is public. Do not post real balances, account numbers or screenshots that show them.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like instead?
+    validations:
+      required: true
