@@ -51,3 +51,11 @@ To fix a translation, use the Translation form. It asks for the current text
 and your version, and adds the `translation` label.
 
 To help with a new language, write to translations@wealthally.app.
+
+## Licence
+
+Text you contribute here is published under the
+[Creative Commons Attribution 4.0 licence](LICENSE) (CC BY 4.0). Anyone can
+use and change it, including in WealthAlly, as long as they credit the author.
+
+Only post text you wrote yourself or have the right to share.

@@ -33,3 +33,8 @@ to translations@wealthally.app.
 
 - [How to contribute](CONTRIBUTING.md)
 - [Code of conduct](CODE_OF_CONDUCT.md)
+
+## Licence
+
+The text in this repository, including what people contribute, is under
+[CC BY 4.0](LICENSE). The WealthAlly name, logo and app are not.
