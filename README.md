@@ -1,10 +1,11 @@
-# WealthAlly community
+# WealthAlly user community
 
 WealthAlly is a personal finance app. It shows what you own, what you owe
 and where your money is heading. More at https://wealthally.app.
 
-This is the place to report bugs, suggest changes and help with
-translations. The app's source code is not here.
+This is the place for people who use WealthAlly to report bugs, ask
+questions, suggest changes and help with translations. The app's source code
+is not here.
 
 ## Where to post
 
