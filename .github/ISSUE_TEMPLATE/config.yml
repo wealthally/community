@@ -1,11 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Discuss an idea
-    url: https://github.com/wealthally/community/discussions/new?category=ideas
-    about: The best place for an idea that still needs some thought.
   - name: Ask a question
     url: https://github.com/wealthally/community/discussions/new?category=q-a
     about: Ask how something works.
-  - name: Report a security problem
-    url: https://github.com/wealthally/community/security/policy
-    about: Please do not post security problems in public.
+  - name: Discuss an idea
+    url: https://github.com/wealthally/community/discussions/new?category=ideas
+    about: The best place for an idea that still needs some thought.

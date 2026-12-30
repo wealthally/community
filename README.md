@@ -8,10 +8,10 @@ translations. The app's source code is not here.
 
 ## Where to post
 
+- You have a question: [ask it in Q&A](https://github.com/wealthally/community/discussions/new?category=q-a).
 - Something is broken: [open an issue](https://github.com/wealthally/community/issues/new/choose).
 - You have an idea: [start a discussion](https://github.com/wealthally/community/discussions/new?category=ideas).
   If you already know exactly what you want, an issue is fine too.
-- You have a question: [ask it in Q&A](https://github.com/wealthally/community/discussions/new?category=q-a).
 - You found a security problem: do not post it here. See [SECURITY.md](SECURITY.md).
 
 If we decide to build an idea from a discussion, we open an issue and link
