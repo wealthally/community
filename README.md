@@ -33,6 +33,7 @@ to translations@wealthally.app.
 
 - [How to contribute](CONTRIBUTING.md)
 - [Code of conduct](CODE_OF_CONDUCT.md)
+- [Credits](CREDITS.md)
 
 ## Licence
 

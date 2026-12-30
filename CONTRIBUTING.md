@@ -56,6 +56,11 @@ To help with a new language, write to translations@wealthally.app.
 
 Text you contribute here is published under the
 [Creative Commons Attribution 4.0 licence](LICENSE) (CC BY 4.0). Anyone can
-use and change it, including in WealthAlly, as long as they credit the author.
+use and change it, as long as they credit the author.
+
+When we use your text in WealthAlly, we credit you in [CREDITS.md](CREDITS.md).
+By contributing, you agree that this is enough and that we do not have to
+credit you anywhere else. We use your GitHub username unless you ask for
+another name.
 
 Only post text you wrote yourself or have the right to share.
